@@ -1,0 +1,22 @@
+# Core ML and Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# Image Processing
+Pillow>=9.0.0
+opencv-python>=4.5.0
+
+# Data Analysis and Visualization
+pandas>=1.3.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Utilities
+tqdm>=4.62.0
+pathlib2>=2.3.0
+
+# Optional: For better performance
+# CUDA toolkit (if using GPU)
+# Install separately based on your system
