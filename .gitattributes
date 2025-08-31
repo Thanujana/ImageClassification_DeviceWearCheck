@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
+=======
+>>>>>>> f1473dded6f8e5a3ab479951be2832f9f684c387
 *.pth filter=lfs diff=lfs merge=lfs -text
 *.pt filter=lfs diff=lfs merge=lfs -text
 *.onnx filter=lfs diff=lfs merge=lfs -text
